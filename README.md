@@ -2,6 +2,8 @@
 
 AI engineer in London. I build LLM agents and the evaluation around them.
 
+More at [ryang-site.vercel.app](https://ryang-site.vercel.app).
+
 **Agents and retrieval**
 - [meeting-notes-graphrag-agent](https://github.com/RYangData/meeting-notes-graphrag-agent): an agent over a corpus of meeting notes, with hybrid retrieval, an LLM-extracted knowledge graph and an eval harness
 - [astra-stock-analyst](https://github.com/RYangData/astra-stock-analyst): multi-agent fundamental stock analysis with deterministic scoring, an MCP server and a 3D web UI
