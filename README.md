@@ -7,7 +7,6 @@ AI engineer in London. I build LLM agents and the evaluation around them.
 - [astra-stock-analyst](https://github.com/RYangData/astra-stock-analyst): multi-agent fundamental stock analysis with deterministic scoring, an MCP server and a 3D web UI
 - [clinical-trials-agent](https://github.com/RYangData/clinical-trials-agent): two agents that answer questions from the public ClinicalTrials.gov API
 - [agent-memory-and-observability](https://github.com/RYangData/agent-memory-and-observability): agent memory built up one layer at a time, then traced with Phoenix and Weave
-- [hybrid-search-pgvector](https://github.com/RYangData/hybrid-search-pgvector): vector plus full-text search in plain Postgres, fused with reciprocal rank fusion
 - [insurance-brochure-rag-dspy](https://github.com/RYangData/insurance-brochure-rag-dspy): a two-hop DSPy RAG chatbot over public insurance brochures
 
 **Models and evals**
@@ -19,6 +18,6 @@ AI engineer in London. I build LLM agents and the evaluation around them.
 - [llm-upskill-notes](https://github.com/RYangData/llm-upskill-notes): transformers from scratch, and notes on agent patterns
 
 **Shipped**
-- [Runbook](https://airunbookprep.com): practice exams for the Claude certifications ([how it was built](https://github.com/RYangData/runbook-writeup))
-- Trip companion apps built with coding agents: [Balkans](https://github.com/RYangData/trip-balkans), [Valencia](https://github.com/RYangData/trip-valencia), [Paris](https://github.com/RYangData/trip-paris), [Côte d'Azur](https://github.com/RYangData/trip-nice), [Croatia](https://github.com/RYangData/trip-croatia), [a 26-day European tour](https://github.com/RYangData/trip-europe-grand-tour)
+- [Runbook](https://airunbookprep.com): practice exams for the Claude certifications
+- Trip companion apps built with coding agents: [Balkans](https://github.com/RYangData/trip-balkans), [Valencia](https://github.com/RYangData/trip-valencia), [Paris](https://github.com/RYangData/trip-paris), [Côte d'Azur](https://github.com/RYangData/trip-nice), [Croatia](https://github.com/RYangData/trip-croatia), [Florence](https://github.com/RYangData/trip-florence), [a 26-day European tour](https://github.com/RYangData/trip-europe-grand-tour)
 - Small things: [Headcount](https://github.com/RYangData/headcount), a population guessing game, and [Sixty](https://github.com/RYangData/sixty), a 60-second mental maths race
