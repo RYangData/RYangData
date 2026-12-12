@@ -1,8 +1,6 @@
 ### Richard Yang
 
-I like solving problems with AI. I started in traditional ML, statistics and time series, then fell for deep learning: computer vision first, then LLMs and agents.
-
-At Deloitte I worked with large enterprises across many industries. Now I'm building AI at FAANG, based in London. Mostly I just love innovating and building.
+I like building things that solve real problems with AI. Came up through stats and classic ML, got hooked on deep learning, and haven't stopped building since. Ex-Deloitte, now FAANG. London.
 
 More at [ryang-site.vercel.app](https://ryang-site.vercel.app).
 
