@@ -1,6 +1,6 @@
 ### Richard Yang
 
-AI engineer in London. I build LLM agents and the evaluation around them.
+Building AI at FAANG, based in London. I build LLM agents and the evaluation around them.
 
 More at [ryang-site.vercel.app](https://ryang-site.vercel.app).
 
