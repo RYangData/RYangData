@@ -1,8 +1,8 @@
 ### Richard Yang
 
-I like building things that solve real problems with AI. Came up through stats and classic ML, got hooked on deep learning, and haven't stopped building since. Ex-Deloitte, now FAANG. London.
+Currently at Amazon, on Alexa for Shopping, where I work on LLM agents and the evaluation that decides whether they ship. Before that: founding AI engineer at PwC and Gilbert & Tobin, and Deloitte, building for large enterprises across a lot of industries. Came for the stats, stayed for the deep learning.
 
-More at [ryang-site.vercel.app](https://ryang-site.vercel.app).
+[ryang-site.vercel.app](https://ryang-site.vercel.app) · [LinkedIn](https://www.linkedin.com/in/richard-yang-737a99139) · [Resume](https://ryang-site.vercel.app/resume.pdf)
 
 **Agents and retrieval**
 - [meeting-notes-graphrag-agent](https://github.com/RYangData/meeting-notes-graphrag-agent): an agent over a corpus of meeting notes, with hybrid retrieval, an LLM-extracted knowledge graph and an eval harness
