@@ -1,6 +1,8 @@
 ### Richard Yang
 
-Building AI at FAANG, based in London. I build LLM agents and the evaluation around them.
+I like solving problems with AI. I started in traditional ML, statistics and time series, then fell for deep learning: computer vision first, then LLMs and agents.
+
+At Deloitte I worked with large enterprises across many industries. Now I'm building AI at FAANG, based in London. Mostly I just love innovating and building.
 
 More at [ryang-site.vercel.app](https://ryang-site.vercel.app).
 
